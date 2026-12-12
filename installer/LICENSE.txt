@@ -1,0 +1,13 @@
+WinAuth License Agreement
+
+Copyright (c) 2026 WinAuth
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated files (the "Software"), to use, copy, modify, merge, publish, distribute and sublicense the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+2. SECURITY NOTICE. WinAuth stores your two-factor secrets in an encrypted vault that is protected by your master password. If you forget the master password, the data cannot be recovered by anyone. Files exported as ".authwin", ".json" or ".conf" contain your secret keys in PLAIN TEXT; keep them private and delete them when you no longer need them. You are responsible for keeping your recovery / backup codes for every service.
+
+3. NETWORK. WinAuth contacts public time servers (time.cloudflare.com, time.windows.com, pool.ntp.org) only to read the current time so that codes are correct. No account data is ever sent over the network.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF ACCESS TO ANY ACCOUNT, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. 

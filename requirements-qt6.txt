@@ -1,0 +1,4 @@
+PyQt6>=6.6
+cryptography>=42
+zxing-cpp>=2.2
+numpy>=1.26
